@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kupon Superbet</title>
+<style>body{font-family:-apple-system,sans-serif;text-align:center;padding:40px 16px}a{display:block;margin:16px auto;padding:14px;max-width:320px;border-radius:10px;text-decoration:none;font-weight:600}.app{background:#e8001c;color:#fff}.web{background:#eee;color:#222}</style>
+</head><body>
+<p>Otwieram kupon w aplikacji Superbet…</p>
+<a class="app" id="app" href="#">Otwórz w aplikacji</a>
+<a class="web" id="web" href="#">Otwórz w przeglądarce</a>
+<script>
+var q = decodeURIComponent(location.hash.slice(1));
+var app = "plsuperbetsport://betslip?" + q;
+var web = "https://superbet.pl/betslip?" + q.replace(/bets\[\]/g, "bets%5B%5D");
+document.getElementById("app").href = app;
+document.getElementById("web").href = web;
+if (q) location.href = app;
+</script>
+</body></html>
